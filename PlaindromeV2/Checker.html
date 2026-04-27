@@ -1,0 +1,43 @@
+<!--Walker Wilson 4/26/2026-->
+<!--Defines the doctype-->
+<!DOCTYPE html>
+<!--defines the language-->
+<html lang="en">
+    <!--header-->
+<head>
+    <!--character set-->
+    <meta charset="UTF-8">
+    <!--viewport scale-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--css link-->
+    <link href="Main.css" rel="stylesheet">
+    <!--Javascript link-->
+    <script src = 'Checker Actions.js'></script>
+    <!--title-->
+    <title>Document</title>
+    <!--end of header-->
+</head>
+<!--body of the webpage-->
+<body>
+    <!--This form contains the input boxes and buttons-->
+    <form id = "Palinput" onsubmit = "return false">
+        <!--This is the first input-->
+    <input type="text" id="input1">
+    <!--Line break-->
+    <br>
+    <!--Second input-->
+    <input type="text" id="input2">
+    <!--Submit button-->
+    <input type = "submit" onclick = "checker()"/>
+    <!--Finished button-->
+    <input type = "button" value="Finished" onclick = "loop()"/>
+    <!--Results-->
+    <p id = "results">Results</p>
+    <!--Prompt-->
+    <p id = "loop">Please type in a word both forward and backward</p>
+    <!--End of form-->
+    </form>
+<!--End of body-->
+</body>
+<!--End of html-->
+</html>
